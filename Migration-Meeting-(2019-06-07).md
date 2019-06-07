@@ -27,7 +27,13 @@
     * Experimente (Ausführung generell)
     * Zusammenarbeit (Team)
     * Infrastruktur
-    * RDTK-as-a-Service
+        - andere Hostnames für leo und bob (aliases?)
+        - Leo -> Build-Cluster?
+            * Rancher
+                - Orchestrierung
+            * Wartungsaufwand
+    * RDTK-as-a-Service (eigtl. Jenkins-as-a-Service)
+        - Leo?
     * Projektantrag KI-Labor
         - BMBF-Ausschreibung für KI-Labore
         - starker Software-Engeneering Bezug -> RDTK
