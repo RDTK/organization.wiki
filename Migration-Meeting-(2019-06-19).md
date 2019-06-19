@@ -14,8 +14,9 @@
 
 * Fork-basiert
   * PRO Alle Rezeptdateien sind sichtbar
-  * CONS Forks inhaltlich unterschiedlich
+  * CON Forks inhaltlich unterschiedlich
 
 * Hierarchie von Repositories
   * PRO Kopplung von build-generator und Basis-Templates
   * PRO Übersichtlichkeit
+  * PRO Automatische Updates
