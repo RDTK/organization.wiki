@@ -11,3 +11,10 @@
 * overlays
 
 ### Recipe Repositories
+
+* Fork-basiert
+  * PRO Alle Rezeptdateien sind sichtbar
+  * CONS Forks inhaltlich unterschiedlich
+
+* Hierarchie von Repositories
+ 
