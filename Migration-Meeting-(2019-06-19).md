@@ -18,3 +18,4 @@
 
 * Hierarchie von Repositories
   * PRO Kopplung von build-generator und Basis-Templates
+  * PRO Übersichtlichkeit
